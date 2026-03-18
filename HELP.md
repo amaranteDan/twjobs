@@ -114,4 +114,11 @@ mysql -u seu_usuario -p -e "DROP DATABASE twjobs;
 ```
 
 ## Application properties
-- set the configurations 
+- set the configurations in the application.properties file
+
+## Clean the cache
+- clean the cache to avoid any issues
+
+```bash
+mvn clean install -U
+```
